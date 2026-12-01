@@ -30,7 +30,7 @@ jobs:
       - name: Install Qt
         uses: jurplel/install-qt-action@v3
         with:
-          version: 6.*
+          version: "6.8.3"
       - name: Install OTF2 Linux
         if: runner.os == 'Linux'
         run: |
