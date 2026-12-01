@@ -55,13 +55,13 @@ jobs:
         run: cmake --build build
 
       - name: Upload linux binary
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         if: runner.os == 'Linux'
         with:
           name: motiv-linux
           path: build/motiv
       - name: Upload Mac binary
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         if: runner.os == 'macOS'
         with:
           name: motiv-macos
